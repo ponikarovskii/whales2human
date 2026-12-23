@@ -1,0 +1,40 @@
+
+below 100 m                                   companion  strangers  above strangers
+sw14_106a sw14_106b  112 min magnetometer        +0.25      +0.13         67%
+sw14_106a sw14_106b  112 min accelerometer       +0.68      -0.06        100%
+sw14_114a sw14_114b  176 min magnetometer        -0.06      +0.12         19%
+sw14_114a sw14_114b  176 min accelerometer       +0.54      -0.10         98%
+sw14_119a sw14_119b  329 min magnetometer        -0.31      -0.12         20%
+sw14_119a sw14_119b  329 min accelerometer       +0.63      +0.23         98%
+sw15_078a sw15_078b   96 min as released         -0.13      +0.15         20%
+sw15_078a sw15_078b   96 min mirrored            -0.34      +0.13         12%
+sw15_078a sw15_078c  319 min as released         +0.37      +0.11         92%
+sw15_078a sw15_078c  319 min mirrored            -0.10      -0.14         65%
+sw15_078b sw15_078c   90 min as released         +0.40      +0.11         95%
+sw15_078b sw15_078c   90 min mirrored            -0.16      -0.14         53%
+sw15_090a sw15_090b  292 min as released         +0.61      +0.17         96%
+sw15_090a sw15_090b  292 min mirrored            -0.03      -0.10         65%
+sw15_091a sw15_091b  274 min as released         +0.49      +0.18         91%
+sw15_091a sw15_091b  274 min mirrored            -0.20      -0.12         41%
+sw15_100a sw15_100b   64 min as released         +0.60      -0.01        100%
+sw15_100a sw15_100b   64 min mirrored            +0.60      -0.29        100%
+
+at the surface, above 6 m                     companion  strangers  above strangers
+sw14_106a sw14_106b   28 min magnetometer        +0.86      +0.35         97%
+sw14_106a sw14_106b   28 min accelerometer       +0.93      +0.10        100%
+sw14_114a sw14_114b  191 min magnetometer        +0.73      +0.02         99%
+sw14_114a sw14_114b  191 min accelerometer       +0.61      +0.05         97%
+sw14_119a sw14_119b  128 min magnetometer        +0.26      +0.00         73%
+sw14_119a sw14_119b  128 min accelerometer       +0.84      +0.30         96%
+sw15_078a sw15_078b   45 min as released         +0.79      +0.19        100%
+sw15_078a sw15_078b   45 min mirrored            +0.74      +0.18        100%
+sw15_078a sw15_078c  147 min as released         +0.61      +0.03         95%
+sw15_078a sw15_078c  147 min mirrored            +0.54      -0.15         97%
+sw15_078b sw15_078c   56 min as released         +0.33      +0.03         78%
+sw15_078b sw15_078c   56 min mirrored            +0.54      -0.15         97%
+sw15_090a sw15_090b  102 min as released         +0.91      +0.24         99%
+sw15_090a sw15_090b  102 min mirrored            -0.19      -0.05         46%
+sw15_091a sw15_091b  120 min as released         +0.56      +0.10         91%
+sw15_091a sw15_091b  120 min mirrored            -0.34      -0.11         21%
+sw15_100a sw15_100b   40 min as released         +0.96      -0.10        100%
+sw15_100a sw15_100b   40 min mirrored            -0.04      -0.28         70%
