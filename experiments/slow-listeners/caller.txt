@@ -1,0 +1,13 @@
+275 recordings of 2023, other whales in 257, 11490 of their moments
+
+seen when                         hunts again        cases  seen  others  chance of as few
+the row is first known            0 to 60 s later       52    24    25.3              0.42
+the row is first known            0 to 120 s later      41    24    26.8              0.21
+the row is first known            30 to 150 s later     35    22    23.2              0.39
+the row is first known            60 to 180 s later     30    15    19.8              0.05
+the row is first known            0 to 180 s later      30    19    22.3              0.12
+20 s after the last slow click    0 to 60 s later       39    16    17.9              0.31
+20 s after the last slow click    0 to 120 s later      28    14    17.2              0.13
+20 s after the last slow click    30 to 150 s later     22    11    13.8              0.15
+20 s after the last slow click    60 to 180 s later     19    10    11.3              0.34
+20 s after the last slow click    0 to 180 s later      19    12    13.1              0.38
