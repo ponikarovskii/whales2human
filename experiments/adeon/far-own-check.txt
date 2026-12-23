@@ -1,0 +1,52 @@
+AMAR510.20190409T192139Z 9606 clicks, 4848 with one clear direction, middle speed error +0.008
+AMAR510.20190412T192139Z 4286 clicks, 2467 with one clear direction, middle speed error +0.152
+AMAR510.20190417T170139Z 6485 clicks, 4372 with one clear direction, middle speed error -0.136
+AMAR510.20190417T232139Z 11140 clicks, 5287 with one clear direction, middle speed error +0.045
+AMAR510.20190505T080139Z 4343 clicks, 3222 with one clear direction, middle speed error +0.175
+AMAR511.20181108T230104Z 2497 clicks, 1753 with one clear direction, middle speed error +0.103
+AMAR511.20181108T232104Z 2932 clicks, 2382 with one clear direction, middle speed error +0.092
+AMAR511.20181108T234104Z 1669 clicks, 1358 with one clear direction, middle speed error -0.089
+AMAR511.20181109T000104Z 2547 clicks, 1957 with one clear direction, middle speed error -0.117
+AMAR511.20181109T004104Z 2076 clicks, 1658 with one clear direction, middle speed error -0.127
+
+AMAR510: shape of the array fitted, speed right to 1.7% for the middle click
+170 table rows. Turned by one angle (mirrored sense): 12 clicks or more within 3 degrees in 100% of rows; at other angles 9%, at most 35%
+  AMAR510.20190409T192139Z whale 0: 10 of 10 rows, mine minus table +0.3 (scatter 0.32), drift table -0.59, mine -0.43 degrees a minute
+  AMAR510.20190409T192139Z whale 1: 15 of 15 rows, mine minus table +0.2 (scatter 0.69), drift table -0.75, mine -0.74 degrees a minute
+  AMAR510.20190409T192139Z whale 2: 5 of 5 rows, mine minus table -0.3 (scatter 0.35), drift table +1.73, mine +1.71 degrees a minute
+  AMAR510.20190412T192139Z whale 0: 16 of 16 rows, mine minus table -0.6 (scatter 0.20), drift table -1.09, mine -1.04 degrees a minute
+  AMAR510.20190412T192139Z whale 1: 6 of 6 rows, mine minus table -0.6 (scatter 0.70), drift table -1.79, mine -2.38 degrees a minute
+  AMAR510.20190412T192139Z whale 2: 5 of 5 rows, mine minus table -0.7 (scatter 0.20), drift table +1.06, mine +0.88 degrees a minute
+  AMAR510.20190417T170139Z whale 0: 16 of 16 rows, mine minus table -0.7 (scatter 0.07), drift table -0.23, mine -0.24 degrees a minute
+  AMAR510.20190417T170139Z whale 1: 5 of 5 rows, mine minus table -0.7 (scatter 0.12), drift table +0.54, mine +0.41 degrees a minute
+  AMAR510.20190417T170139Z whale 2: 7 of 7 rows, mine minus table -0.4 (scatter 0.16), drift table +0.62, mine +0.67 degrees a minute
+  AMAR510.20190417T170139Z whale 3: 5 of 5 rows, mine minus table -0.8 (scatter 0.07), drift table +0.35, mine +0.40 degrees a minute
+  AMAR510.20190417T232139Z whale 0: 7 of 7 rows, mine minus table +0.4 (scatter 0.69), drift table -0.37, mine -0.08 degrees a minute
+  AMAR510.20190417T232139Z whale 1: 6 of 6 rows, mine minus table -0.3 (scatter 0.62), drift table +0.05, mine +0.24 degrees a minute
+  AMAR510.20190417T232139Z whale 2: 5 of 5 rows, mine minus table -0.2 (scatter 1.15), drift table -0.86, mine -1.73 degrees a minute
+  AMAR510.20190417T232139Z whale 3: 12 of 12 rows, mine minus table +1.9 (scatter 0.88), drift table -1.16, mine -1.24 degrees a minute
+  AMAR510.20190417T232139Z whale 4: 8 of 8 rows, mine minus table +0.1 (scatter 1.02), drift table -0.50, mine -0.95 degrees a minute
+  AMAR510.20190417T232139Z whale 5: 6 of 6 rows, mine minus table -1.0 (scatter 0.10), drift table -0.94, mine -0.90 degrees a minute
+  AMAR510.20190417T232139Z whale 6: 6 of 6 rows, mine minus table -0.1 (scatter 0.15), drift table -1.52, mine -1.53 degrees a minute
+  AMAR510.20190505T080139Z whale 0: 6 of 6 rows, mine minus table -1.2 (scatter 0.28), drift table +1.49, mine +1.24 degrees a minute
+  AMAR510.20190505T080139Z whale 1: 11 of 11 rows, mine minus table -0.1 (scatter 1.74), drift table +3.81, mine +3.31 degrees a minute
+  AMAR510.20190505T080139Z whale 2: 13 of 13 rows, mine minus table +2.7 (scatter 1.28), drift table +2.51, mine +2.96 degrees a minute
+  all rows: middle difference -0.35, half within 0.49, largest 4.1 degrees
+
+AMAR511: shape of the array fitted, speed right to 1.1% for the middle click
+  the vertical was fitted to the table too
+113 table rows. Turned by one angle (mirrored sense): 12 clicks or more within 3 degrees in 98% of rows; at other angles 6%, at most 31%
+  AMAR511.20181108T230104Z whale 0: 11 of 11 rows, mine minus table +1.6 (scatter 0.43), drift table +2.13, mine +2.01 degrees a minute
+  AMAR511.20181108T230104Z whale 1: 7 of 7 rows, mine minus table +1.7 (scatter 1.59), drift table +0.80, mine +0.83 degrees a minute
+  AMAR511.20181108T230104Z whale 2: 6 of 6 rows, mine minus table +2.4 (scatter 0.71), drift table +1.00, mine +0.87 degrees a minute
+  AMAR511.20181108T232104Z whale 0: 9 of 9 rows, mine minus table -2.8 (scatter 0.91), drift table +0.87, mine +0.62 degrees a minute
+  AMAR511.20181108T232104Z whale 1: 14 of 14 rows, mine minus table +1.5 (scatter 1.02), drift table +1.11, mine +0.99 degrees a minute
+  AMAR511.20181108T232104Z whale 2: 8 of 8 rows, mine minus table -0.8 (scatter 0.49), drift table -0.43, mine -0.27 degrees a minute
+  AMAR511.20181108T232104Z whale 3: 8 of 8 rows, mine minus table -3.0 (scatter 0.60), drift table +0.45, mine +0.19 degrees a minute
+  AMAR511.20181108T234104Z whale 0: 9 of 9 rows, mine minus table -3.3 (scatter 0.50), drift table -1.19, mine -1.01 degrees a minute
+  AMAR511.20181108T234104Z whale 1: 5 of 5 rows, mine minus table -1.8 (scatter 0.71), drift table +0.35, mine +0.89 degrees a minute
+  AMAR511.20181109T000104Z whale 0: 16 of 16 rows, mine minus table -3.1 (scatter 0.46), drift table -0.26, mine -0.16 degrees a minute
+  AMAR511.20181109T000104Z whale 1: 5 of 5 rows, mine minus table -2.0 (scatter 1.39), drift table -0.46, mine +0.72 degrees a minute
+  AMAR511.20181109T004104Z whale 0: 9 of 9 rows, mine minus table -2.8 (scatter 0.14), drift table -0.26, mine -0.24 degrees a minute
+  AMAR511.20181109T004104Z whale 1: 6 of 6 rows, mine minus table -1.9 (scatter 0.85), drift table -0.46, mine +0.03 degrees a minute
+  all rows: middle difference -1.94, half within 1.29, largest 6.8 degrees
