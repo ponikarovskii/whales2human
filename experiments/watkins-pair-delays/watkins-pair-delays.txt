@@ -1,0 +1,51 @@
+1. Codas: SD of the delay over the clicks of one coda; control = second channel read 20 s later
+  81031 CH1-CH2: codas 38, on both 8, SD median 0.208 ms, SD <= 0.3 ms 5 (control 0), delays -28.5 to 11.8 ms
+  81032 CH1-CH2: codas 50, on both 46, SD median 0.068 ms, SD <= 0.3 ms 44 (control 0), delays -14.7 to 4.1 ms
+  84015 hi1-hi2: codas 70, on both 63, SD median 0.068 ms, SD <= 0.3 ms 61 (control 0), delays -15.4 to 17.1 ms
+  84015 hi1-hi3: codas 70, on both 60, SD median 0.059 ms, SD <= 0.3 ms 58 (control 0), delays -25.5 to 18.3 ms
+  84015 hi1-hi4: codas 70, on both 42, SD median 0.103 ms, SD <= 0.3 ms 34 (control 0), delays -17.5 to 35.8 ms
+  84015 hi2-hi3: codas 70, on both 62, SD median 0.065 ms, SD <= 0.3 ms 60 (control 0), delays -15.4 to 24.6 ms
+  84015 hi2-hi4: codas 70, on both 43, SD median 0.111 ms, SD <= 0.3 ms 34 (control 0), delays -16.2 to 41.7 ms
+  84015 hi3-hi4: codas 70, on both 42, SD median 0.126 ms, SD <= 0.3 ms 33 (control 0), delays -1.2 to 17.6 ms
+  90009 C12L-C12R: codas 32, on both 31, SD median 0.051 ms, SD <= 0.3 ms 31 (control 0), delays -22.0 to 16.5 ms
+  90009 C34L-C34R: codas 32, on both 1, SD median 0.887 ms, SD <= 0.3 ms 0 (control 0), delays 0.8 to 0.8 ms
+  90033 C12L-C12R: codas 32, on both 18, SD median 0.072 ms, SD <= 0.3 ms 18 (control 0), delays 2.5 to 10.1 ms
+  90033 C12L-C34L: codas 32, on both 18, SD median 0.265 ms, SD <= 0.3 ms 12 (control 0), delays 665.2 to 841.6 ms
+  90033 C12L-C34R: codas 32, on both 16, SD median 0.283 ms, SD <= 0.3 ms 9 (control 0), delays 662.3 to 783.4 ms
+  90033 C12R-C34L: codas 32, on both 21, SD median 0.222 ms, SD <= 0.3 ms 14 (control 0), delays 655.4 to 839.1 ms
+  90033 C12R-C34R: codas 32, on both 20, SD median 0.254 ms, SD <= 0.3 ms 11 (control 0), delays 652.5 to 833.9 ms
+  90033 C34L-C34R: codas 32, on both 20, SD median 0.085 ms, SD <= 0.3 ms 17 (control 0), delays -3.1 to 9.2 ms
+  90036 CH1-CH2: codas 12, on both 12, SD median 0.140 ms, SD <= 0.3 ms 9 (control 0), delays 11.8 to 22.2 ms
+  90039 CH3-CH4: codas 9, on both 2, SD median 0.088 ms, SD <= 0.3 ms 2 (control 0), delays 21.4 to 23.4 ms
+  90040 CH1-CH2: codas 68, on both 53, SD median 0.056 ms, SD <= 0.3 ms 52 (control 0), delays -18.4 to 0.1 ms
+  90040 CH1-CH3: codas 68, on both 32, SD median 0.169 ms, SD <= 0.3 ms 29 (control 0), delays 129.4 to 602.9 ms
+  90040 CH1-CH4: codas 68, on both 51, SD median 0.243 ms, SD <= 0.3 ms 36 (control 0), delays 144.0 to 609.4 ms
+  90040 CH2-CH3: codas 68, on both 35, SD median 0.177 ms, SD <= 0.3 ms 29 (control 0), delays 131.3 to 620.7 ms
+  90040 CH2-CH4: codas 68, on both 59, SD median 0.243 ms, SD <= 0.3 ms 40 (control 0), delays 146.2 to 633.9 ms
+  90040 CH3-CH4: codas 68, on both 34, SD median 0.112 ms, SD <= 0.3 ms 28 (control 0), delays 6.0 to 15.9 ms
+2. Neighbouring codas, first pair of each tape, SD <= 0.3 ms: delays within 1 ms
+  81031 CH1-CH2: next coda within 10 s 0/0, codas more than 60 s apart 1/8
+  81032 CH1-CH2: next coda within 10 s 36/36, codas more than 60 s apart 7/645
+  84015 hi1-hi2: next coda within 10 s 37/38, codas more than 60 s apart 287/1600
+  90009 C12L-C12R: next coda within 10 s 27/27, codas more than 60 s apart 28/281
+  90033 C34L-C34R: next coda within 10 s 9/11, codas more than 60 s apart 13/51
+  90036 CH1-CH2: next coda within 10 s 3/3, codas more than 60 s apart 10/24
+  90039 CH3-CH4: next coda within 10 s 0/0, codas more than 60 s apart 0/0
+  90040 CH1-CH2: next coda within 10 s 40/40, codas more than 60 s apart 98/1117
+  all: 152/155 and 444/3726
+3. Nine-click W01 openings per tape and pair; control = second channel shifted by 0.7, -0.9, 1.7, -2.3 s
+  81031 CH1-CH2: 29.0 min, eligible 1, clean 0, control eligible 0.00
+  81032 CH1-CH2: 29.0 min, eligible 5, clean 3, control eligible 0.00
+  84015 hi1-hi2: 26.0 min, eligible 4, clean 1, control eligible 0.25
+  84015 hi3-hi4: 26.0 min, eligible 3, clean 1, control eligible 0.00
+  90009 C12L-C12R: 28.0 min, eligible 7, clean 7, control eligible 0.00
+  90009 C34L-C34R: 28.0 min, eligible 6, clean 5, control eligible 0.00
+  90033 C12L-C12R: 28.0 min, eligible 1, clean 1, control eligible 0.25
+  90033 C34L-C34R: 28.0 min, eligible 7, clean 5, control eligible 0.00
+  90036 CH1-CH2: 28.0 min, eligible 13, clean 12, control eligible 0.00
+  90036 CH3-CH4: 28.0 min, eligible 2, clean 0, control eligible 0.00
+  90039 CH1-CH2: 28.0 min, eligible 0, clean 0, control eligible 0.00
+  90039 CH3-CH4: 28.0 min, eligible 2, clean 1, control eligible 0.00
+  90040 CH1-CH2: 28.0 min, eligible 37, clean 25, control eligible 1.00
+  90040 CH3-CH4: 28.0 min, eligible 24, clean 19, control eligible 0.00
+  90040: 19 of 37 openings of CH1-CH2 are also found by CH3-CH4 alone; shifted 1.12
